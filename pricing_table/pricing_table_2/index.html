@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pricing_table_2</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        padding: 0;
+        margin: 0;
+        color: #1E0E62;
+    }
+    body{
+        font-family: sans-serif;
+        width: 100%;
+        min-height: 100vh;
+        text-align: center;
+        align-items: center;
+    }
+    #container{
+        display: flex;
+        flex-direction: column;
+        justify-self: center;
+        padding: 80px 215px 90px;
+    }
+    .title h4{
+        font-size: 14px;
+        font-weight: bold;
+        line-height: 26px;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #151439;
+        opacity: 0.4;
+        margin-bottom: 10px;
+    }
+    .title h1{
+        font-size: 42px;
+        line-height: 52px;
+        font-weight: bold;
+        letter-spacing: -0.4px;
+        margin-bottom: 60px;
+    }
+    .box{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 57px;
+    }
+    h3{
+        font-size: 22px;
+        line-height: 32px;
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+    h5{
+        font-size: 16px;
+        font-weight: 100;
+        line-height: 26px;
+        color: #151439;
+        opacity: 0.4;
+        margin-bottom: 25px;
+    }
+    .price img{
+        margin-bottom: 42px;
+    }
+    .price a{
+        font-size: 18px;
+        line-height: 26px;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 12px 30px;
+        border: 2px solid #EBEAED;
+        border-radius: 100px;
+    }
+    .price p{
+        font-size: 16px;
+        line-height: 26px;
+        font-weight: 100;
+        margin-top: 45px;
+    }
+    .blue a{
+        color: #ffffff;
+        border: 2px solid #25DAC5;
+        background-color: #25DAC5;
+    }
+</style>
+<body>
+    <div id="container">
+        <div class="title">
+            <h4>Pricing Plan</h4>
+            <h1>Clear & Simple</h1>
+        </div>
+        <div class="box">
+            <div class="price">
+                <h3>Free</h3>
+                <h5>$0/month</h5>
+                <img src="pri2_1.png" alt=""><br>
+                <a href="">Get Started</a>
+                <p>Up to 5 Members <br>Backups for 2 Weeks <br>50 Mb per File <br>100 Messages</p>
+            </div>
+            <div class="price">
+                <h3>Starter</h3>
+                <h5>$9.99/month</h5>
+                <img src="pri2_2.png" alt=""><br>
+                <a href="">Get Started</a>
+                <p>Up to 10 Members <br>Backups for 2 Month <br>250 Mb per File <br>1000 Messages</p>
+            </div>
+            <div class="price blue">
+                <h3>Standart</h3>
+                <h5>$19.99/month</h5>
+                <img src="pri2_3.png" alt=""><br>
+                <a href="">Get Started</a>
+                <p>Up to 20 Members <br>Backups for 6 Month <br>Unlimited Size per File <br>Unlimited Messages</p>
+            </div>
+            <div class="price">
+                <h3>Enterprise</h3>
+                <h5>$49.99/month</h5>
+                <img src="pri2_4.png" alt=""><br>
+                <a href="">Get Started</a>
+                <p>Up to 20 Members <br>Backups for 12 Month <br>Unlimited Size per File <br>Unlimited Messages</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

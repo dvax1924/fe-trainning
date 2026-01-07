@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Grid Fixed</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box; 
+        }
+        body {
+            font-family: sans-serif;
+            color: #1E0E62;
+            width: 100%;
+            min-height: 100vh;
+            background-color: #fff;
+        }
+
+        #container {
+            max-width: 1170px;
+            margin: 0 auto; 
+            padding: 100px 20px;
+            text-align: center; 
+        }
+
+        .title {
+            margin-bottom: 70px;
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 52px;
+            letter-spacing: -0.4px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .title p {
+            font-size: 16px;
+            line-height: 26px;
+            color: #151439;
+            opacity: 0.4; 
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .card {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); 
+            gap: 30px;
+        }
+
+        .box {
+            width: 100%;
+            border: 2px solid #EBEAED;
+            border-radius: 10px;
+            padding-bottom: 40px; 
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .info {
+            padding: 0 20px;
+        }
+
+        .info h3 {
+            font-size: 22px;
+            line-height: 32px;
+            font-weight: 500;
+            margin-bottom: 12px;
+        }
+
+        .info p {
+            font-size: 16px;
+            line-height: 26px;
+            color: #151439;
+            opacity: 0.4;
+            margin-bottom: 20px;
+        }
+
+        .price {
+            margin-top: 16px;
+        }
+
+        .price a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: bold;
+            line-height: 22px;
+            border: 2px solid #25DAC5;
+            border-radius: 100px;
+            padding: 10px 24px;
+            background-color: #25DAC5;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="title">
+            <h1>New Shades for Summer</h1>
+            <p>The innovative detail of the original shoe was the "loose lining" of soft canvas that was intended to provide flexibility and prevent blisters.</p>
+        </div>
+
+        <div class="card">
+            <div class="box">
+                <img src="all_star.png" alt="all_star">
+                <div class="info">
+                    <h3>Chuck Taylor All Star</h3>
+                    <p>• Medial eyelets enhance airflow <br>• Classic All Star ankle patch</p>
+                </div>
+                <div class="price">
+                    <a href="#">$80 Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="monochrome.png" alt="monochrome">
+                <div class="info">
+                    <h3>Chuck Taylor Monochrome</h3>
+                    <p>• High profile for classic coverage <br>• Medial eyelets enhance airflow</p>
+                </div>
+                <div class="price">
+                    <a href="#">$60 Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="all_star_high.png" alt="all_star_high">
+                <div class="info">
+                    <h3>Chuck Taylor All Star High</h3>
+                    <p>• Classic canvas upper for casual <br>• 30 colors and prints to choose</p>
+                </div>
+                <div class="price">
+                    <a href="#">$75 Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="all_star_custom.png" alt="all_star_custom">
+                <div class="info">
+                    <h3>Converse All Star Custom</h3>
+                    <p>• Classic canvas upper for casual <br>• Classic All Star ankle patch</p>
+                </div>
+                <div class="price">
+                    <a href="#">$65 Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="monochrome2.png" alt="monochrome2">
+                <div class="info">
+                    <h3>Chuck Taylor Monochrome</h3>
+                    <p>• Reimagined All Star license plate <br>• Low profile for ultimate flexibility</p>
+                </div>
+                <div class="price">
+                    <a href="#">$65 Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="lowtop.png" alt="lowtop">
+                <div class="info">
+                    <h3>Chuck Taylor Low Top</h3>
+                    <p>• Low profile for ultimate flexibility <br>• Medial eyelets enhance airflow</p>
+                </div>
+                <div class="price">
+                    <a href="#">$55 Add to Bag</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

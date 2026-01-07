@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form_13</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        font-family: sans-serif;
+        color: #1E0E62;
+        width: 100%;
+        min-height: 100vh;
+    }
+    .main{
+        max-width: 970px;
+        height: 770px;
+        margin: 100px 215px;
+        align-items: center;
+    }
+    .main h1{
+        font-size: 42px;
+        line-height: 52px;
+        letter-spacing: -0.4px;
+        font-weight: bold;
+        text-align: center;
+        margin-bottom: 45px;
+    }
+    .box1{
+        border: 2px solid #EBEAED;
+        border-radius: 10px;
+        margin-bottom: 30px;
+    }
+    .box1, .box2{
+        width:970px;
+    }
+    .left{
+        display: flex;
+        align-items: baseline;
+        margin-left: 64px;
+    }
+    .method1{
+        margin: 45px auto 29.8px 18px ;
+    }
+    .method1 h1,.method2 h1{
+        font-size: 18px;
+        line-height: 28px;
+        font-weight: 500;
+        margin-bottom: 7px;
+    }
+    .method1 p, .method2 p{
+        font-size: 16px;
+        line-height: 26px;
+        color: #151439;
+        opacity: 40%;
+    }
+    .left input{
+        margin-top: 45px;
+    }
+    .radio{
+        appearance:none;
+        width: 16px;
+        height: 16px;
+        border-radius: 100%;
+        border:2px solid #EBEAED;
+        position:relative;
+        cursor:pointer;
+    }
+    .radio:checked{
+        border-color: #25DAC5;
+        background-color: #25DAC5;
+    }
+    .radio:checked::after{
+        content:"";
+        position:absolute;
+        inset: 1.5px;
+        border-radius:100%;
+        background:#1E0E62;
+    }
+    .email input{
+        border-radius: 100px;
+        padding-left: 24px;
+        margin-left: 100px;
+        margin-bottom: 44.2px;
+    }
+    ::-webkit-input-placeholder{
+        color: #151439;
+        opacity: 40%;
+    }
+    .box2{
+        border: 2px solid #25DAC5;
+        border-radius: 10px;
+    }    
+    .top {
+        display: flex;
+        margin-bottom: 28.8px;
+    }
+    .logo{
+        margin-top: 26px;
+        margin-left: 290px;
+    }
+    .bottom{
+        display: grid;
+        grid-template-columns: 1.1fr 1fr 1fr;
+        grid-template-areas: 
+            "num exp exp"
+            "name cvv btn";
+        gap: 34px 30px;
+        align-items: end;
+        margin: auto 100px 65px 100px;
+    }
+    .num{
+        grid-area: num;
+    }
+    .exp{
+        grid-area: exp;
+    }
+    .name{
+        grid-area: name;
+    }
+    .cvv{
+        grid-area: cvv;
+    }
+    .btn-check{
+        grid-area: btn;
+        display: flex;
+        justify-content: flex-end;
+    }
+    .field label{
+        font-size: 14px;
+        line-height: 26px;
+        letter-spacing: 2px;
+        font-weight: bold;
+        margin-bottom: 7px;
+    }
+    input{
+        border-radius: 100px;
+        border: 2px solid #EBEAED;
+        width: 370px;
+        height: 50px;
+        font-size: 18px;
+        font-weight: 500;
+        line-height: 26px;
+    }
+    .small input{
+        width: 77px;
+    }
+    .btn-check a{
+        color: #ffffff;
+        background-color: #25DAC5;
+        border: 1px solid #25DAC5;
+        padding: 12px 29px;
+        border-radius: 100px;
+        text-decoration: none;
+    }
+</style>
+<body>
+    <div class="main">
+        <h1>Choose Your Payment Method</h1>
+        <div class="box1">
+                <div class="left">
+                    <input type="radio" class="radio" id="pp">
+                    <div class="method1">
+                        <h4>PayPal</h4>
+                        <p>Safe payment online. Credit card needed. PayPal account is not necessary.</p>
+                    </div>
+                </div>
+                <div class="email">
+                    <input type="email" name="email" placeholder="Email address">
+                </div>
+            </div>
+            <div class="box2">
+                <div class="top">
+                    <div class="left">
+                        <input type="radio" class="radio" id="cc" checked>
+                        <div class="method2">
+                            <h4>Credit Card</h4>
+                            <p>Safe money transfer using your bank account.</p>
+                        </div>
+                    </div>
+                        <div class="logo">
+                            <img src="fa-cc-visa.png" alt="fa-cc-visa">
+                            <img src="fa-cc-mastercard.png" alt="fa-cc-mastercard">
+                            <img src="fa-cc-discover.png" alt="fa-cc-discover">
+                            <img src="fa-cc-amex.png" alt="fa-cc-amex">
+                        </div>
+                </div>
+                <div class="bottom">
+                    <div class="field num">
+                        <label>CREDIT CARD NUMBER</label> <br>
+                        <input type="text">
+                    </div>
+                    <div class="field exp">
+                        <label>EXPIRATION</label> <br>
+                        <input type="text">
+                    </div>
+                    <div class="field name">
+                        <label>CARDHOLDER NAME</label> <br>
+                        <input type="text">
+                    </div>
+                    <div class="field small cvv">
+                        <label>CVV CODE</label> <br>
+                        <input type="text">
+                    </div>
+                    <div class="btn-check">
+                        <a href="#">Checkout</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

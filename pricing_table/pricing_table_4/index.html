@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pricing_table_4</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        color: #ffffff;
+    }
+    body{
+        font-family: sans-serif;
+        width: 100%;
+        min-height: 100vh;
+        background-image: linear-gradient(rgba(30, 14, 98, 0.6), rgba(30, 14, 98, 0.6)), url(Background.png);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    #container{
+        display: flex;
+        flex-direction: column;
+        padding: 100px 114px;
+        justify-self: center;
+    }
+    .title h1{
+        font-size: 42px;
+        line-height: 52px;
+        letter-spacing: -0.4px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .title{
+        margin-bottom: 54px;
+        text-align: center;
+    }
+    .title p{
+        font-size: 22px;
+        line-height: 32px;
+        font-weight: 500;
+    }
+    .box{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 30px;
+    }
+    .price{
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        border-radius: 10px;
+        padding: 64px 70px 56px 44px;
+    }
+    h4{
+        font-size: 22px;
+        line-height: 32px;
+        font-weight: 500;
+        margin-bottom: 22px;
+    }
+    .top{
+        display: flex;
+        margin-bottom: 44px;
+    }
+    .top h1{
+        font-size: 58px;
+        line-height: 70px;
+        font-weight: bold;
+        letter-spacing: -1px;
+    }
+    .top small{
+        font-size: 16px;
+        line-height: 26px;
+        margin-top: 5px;
+    }
+    li{
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .check li{
+        list-style-image: url(Check\ Icon.png);
+    }
+    .uncheck li{
+        list-style: none;
+        opacity: 0.7;
+    }
+    .list{
+        margin-bottom: 30px;
+    }
+    a{
+        font-size: 20px;
+        line-height: 26px;
+        font-weight: 500;
+        padding: 17px 59px;
+        text-decoration: none;
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        border-radius: 100px;
+    }
+    .middle a{
+        border: 2px solid #E93A7D;
+        background-color: #E93A7D;
+    }
+</style>
+<body>
+    <div id="container">
+        <div class="title">
+            <h1>Plans & Pricing</h1>
+            <p>Startup Framework is free forever — you only pay for <br>custom domain hosting or to export your site.</p>
+        </div>
+        <div class="box">
+            <div class="price">
+                <h4>Starter</h4>
+                <div class="top">
+                    <h1>9.99</h1>
+                    <small>$</small>
+                </div class="top">
+                <div class="list">
+                    <ul class="check">
+                        <li>2 GB of space</li>
+                        <li>14 days of backups</li>
+                        <li>Social integrations</li>
+                        <li>Client billing</li>
+                    </ul>
+                    <ul class="uncheck">
+                        <li>Remote access</li>
+                        <li>Custom domain</li>
+                        <li>24 hours support</li>
+                        <li>Admin tools</li>
+                        <li>Collaboration tools</li>
+                        <li>User management</li>
+                    </ul>
+                </div>
+                <a href="">Get Started</a>
+            </div>
+            <div class="price middle">
+                <h4>Professional</h4>
+                <div class="top">
+                    <h1>19.99</h1>
+                    <small>$</small>
+                </div class="top">
+                <div class="list">
+                    <ul class="check">
+                    <li>2 GB of space</li>
+                    <li>14 days of backups</li>
+                    <li>Social integrations</li>
+                    <li>Client billing</li>
+                    <li>Remote access</li>
+                    <li>Custom domain</li>
+                    <li>24 hours support</li>
+                </ul>
+                <ul class="uncheck">
+                    <li>Admin tools</li>
+                    <li>Collaboration tools</li>
+                    <li>User management</li>
+                </ul>
+                </div>
+                <a href="">Get Started</a>
+            </div>
+            <div class="price">
+                <h4>Team</h4>
+                <div class="top">
+                    <h1>49.99</h1>
+                    <small>$</small>
+                </div class="top">
+                <div class="list">
+                    <ul class="check">
+                    <li>2 GB of space</li>
+                    <li>14 days of backups</li>
+                    <li>Social integrations</li>
+                    <li>Client billing</li>
+                    <li>Remote access</li>
+                    <li>Custom domain</li>
+                    <li>24 hours support</li>
+                    <li>Admin tools</li>
+                    <li>Collaboration tools</li>
+                    <li>User management</li>
+                </ul>
+                </div>
+                <a href="">Get Started</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

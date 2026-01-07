@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        color: #1E0E62;
+        text-align: center;
+        }
+    body{
+        font-family: sans-serif;
+        width: 100%;
+        height: 100vh;
+    }
+    #container{
+        padding: 100px 115px;
+        justify-self: center;
+        align-items: center;
+    }
+    .title h1{
+        font-size: 42px;
+        line-height: 52px;
+        font-weight: bold;
+        letter-spacing: -0.4px;
+        margin-bottom: 24px;
+    }
+    p{
+        font-size: 16px;
+        line-height: 26px;
+    }
+    .first p, .third p{
+        color: #151439;
+        opacity: 0.4;
+    }
+    .title{
+        margin-bottom: 64px;
+        
+    }
+    .grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 31px;
+    }
+    .box{
+        border: 2px solid #EBEAED;
+        border-radius: 10px;
+        padding: 41px 55px;
+        margin-bottom: 38px;
+    }
+    .box h4{
+        font-size: 14px;
+        line-height: 26px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 24px;
+    }
+    .cost{
+        display: flex;
+        gap: 20px;
+        justify-self: center;
+        align-items: center;
+        margin-bottom: 29px;
+    }
+    .left{
+        display: flex;
+    }
+    small{
+        font-size: 16px;
+        line-height: 26px;
+        font-weight: 100;
+        margin-top: 5px;
+    }
+    .left h1{
+        font-size: 58px;
+        line-height: 70px;
+        letter-spacing: -1px;
+    }
+    .usage p{
+        text-align: left;
+    }
+    .list{
+        padding-left: 85px;
+        padding-right: 85px;
+        justify-self: center;
+        margin-bottom: 28px;
+    }
+    .list li{
+        text-align: left;
+        font-size: 16px;
+        line-height: 26px;
+        font-weight: 100;
+        color: #151439;
+        opacity: 0.4;
+    }.check li{
+        list-style-image: url(Check\ Icon\ \(1\).png);
+    }
+    .uncheck li{
+        color: #EBEAED;
+        list-style: none;
+    }
+    a{
+        text-decoration: none;
+        font-size: 18px;
+        line-height: 26px;
+        font-weight: 500;
+        padding: 12px 28px;
+        border: 2px solid #EBEAED;
+        border-radius: 100px;
+    }
+    .second p, .second h1, .second small, .second h4{
+        color: #ffffff;
+    }
+    .second .box{
+        background-color: #2F1893;
+        border-color: #2F1893;
+    }
+    .second a{
+        color: #ffffff;
+        background-color: #25DAC5;
+        border-color: #25DAC5;
+    }
+</style>
+<body>
+    <div id="container">
+        <div class="title">
+            <h1>Simple & flexible pricing built for everyone</h1>
+            <p>Start with 14-day free trial. No credit card needed. Cancel at anytime.</p>
+        </div>
+        <div class="grid">
+            <div class="price first">
+                <div class="box">
+                    <h4>Start</h4>
+                    <div class="cost">
+                        <div class="left">
+                            <small>$</small>
+                            <h1>19</h1>
+                        </div>
+                        <div class="usage">
+                            <p>per user</p>
+                            <p>per month</p>
+                        </div>
+                    </div>
+                    <p>All the features you need to keep your personal files safe, accessible, and easy to share.</p>
+                </div>
+                <div class="list">
+                    <ul class="check">
+                        <li>2 GB of hosting space</li>
+                        <li>14 days of free backups</li>
+                    </ul>
+                    <ul class="uncheck">
+                        <li>Social integrations</li>
+                        <li>Advanced client billing</li>
+                    </ul>
+                </div>
+                <a href="">Start Free Trial</a>
+            </div>
+            <div class="price second">
+                <div class="box">
+                    <h4>Enterprise</h4>
+                    <div class="cost">
+                        <div class="left">
+                            <small>$</small>
+                            <h1>49</h1>
+                        </div>
+                        <div class="usage">
+                            <p>per user</p>
+                            <p>per month</p>
+                        </div>
+                    </div>
+                    <p>All the features you need to keep your personal files safe, accessible, and easy to share.</p>
+                </div>
+                <div class="list">
+                    <ul class="check">
+                        <li>2 GB of hosting space</li>
+                        <li>14 days of free backups</li>
+                        <li>Social integrations</li>
+                    </ul>
+                    <ul class="uncheck">
+                        <li>Advanced client billing</li>
+                    </ul>
+                </div>
+                <a href="">Start Free Trial</a>
+            </div>
+            <div class="price third">
+                <div class="box">
+                    <h4>Enterprise</h4>
+                    <div class="cost">
+                        <div class="left">
+                            <small>$</small>
+                            <h1>99</h1>
+                        </div>
+                        <div class="usage">
+                            <p>per user</p>
+                            <p>per month</p>
+                        </div>
+                    </div>
+                    <p>All the features you need to keep your personal files safe, accessible, and easy to share.</p>
+                </div>
+                <div class="list">
+                    <ul class="check">
+                        <li>2 GB of hosting space</li>
+                        <li>14 days of free backups</li>
+                        <li>Social integrations</li>
+                        <li>Advanced client billing</li>
+                    </ul>
+                </div>
+                <a href="">Start Free Trial</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

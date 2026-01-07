@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feature Section</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: sans-serif;
+            color: #1E0E62;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #fff;
+        }
+
+        #container {
+            max-width: 770px;
+            width: 100%;
+            padding: 315px 100px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 52px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .title {
+            max-width: 758px;
+            margin: 0 auto 60px auto;
+        }
+
+        .title p {
+            font-size: 22px;
+            line-height: 32px;
+            color: #151439;
+            opacity: 0.4; 
+            font-weight: 500;
+        }
+
+        .feature {
+            display: grid;
+            gap: 30px;
+            grid-template-columns: 1fr 1fr;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .box {
+            width: 100%;
+            min-width: 370px;
+            height: 488px;
+            border-radius: 10px;
+            border: 1px solid #EBEAED;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .box img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        .box h3 {
+            font-size: 14px;
+            font-weight: bold;
+            line-height: 26px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .box p {
+            font-size: 16px;
+            line-height: 26px;
+            color: #151439;
+            opacity: 0.4;
+        }
+        .bottom{
+            padding: 42px 53px 48px 56px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="title">
+            <h1>Create Something Awesome</h1>
+            <p>We have created a new product that will help designers, developers and companies create websites for their startups quickly and easily.</p>
+        </div>
+        
+        <div class="feature">
+            <div class="box">
+                <img src="feature_5_1.png" alt="photo1">
+                <div class="bottom">
+                    <h3>Convert Better</h3>
+                    <p>Generate leads and sales with our effective call-to-action blocks from buttons to testimonials to forms.</p>
+                </div>
+            </div>
+            
+            <div class="box">
+                <img src="feature_5_2.png" alt="photo2">
+                <div class="bottom">
+                    <h3>Designed to impress</h3>
+                    <p>Carefully crafted precise design, with harmonious typography and perfect padding around every component.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

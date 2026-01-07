@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact_6</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        font-family: sans-serif;
+        margin: 0;
+        padding: 0;
+
+    }
+    body{
+        width: 100%;
+        min-height: 100vh;
+        color: #1E0E62;
+    }
+    #container{
+        padding: 100px 215px;
+        justify-self: center;
+        align-items: center;
+        display: flex;
+        gap: 130px;
+    }
+    .top{
+        padding-bottom: 35px;
+        border-bottom: 2px solid #EBEAED;
+        margin-bottom: 44px;
+    }
+    h1{
+        font-size: 42px;
+        line-height: 52px;
+        font-weight: bold;
+        letter-spacing: -0.4px;
+        margin-bottom: 25px;
+    }
+    p{
+        font-size: 16px;
+        line-height: 26px;
+        color: #151439;
+        opacity: 0.4;
+    }
+    .title{
+        margin-bottom: 34px;
+        max-width: 370px;
+    }
+    .contact li{
+        font-size: 18px;
+        line-height: 28px;
+        font-weight: 500;
+        margin-bottom: 12px;
+        list-style: none;
+    }
+    .contact li::before{
+        content: "";
+        display: inline-block;
+        width: 20px;
+        height: 20px;
+        margin-right: 16px;
+        background-size: contain;
+        background-repeat: no-repeat;
+    }
+    #phone::before{background-image: url(fa-phone.png);}
+    #envelope::before{background-image: url(fa-envelope.png);}
+    .map h3{
+        font-size: 22px;
+        line-height: 32px;
+        font-weight: 500;
+        margin-bottom: 11px;
+    }
+    .map p{
+        margin-bottom: 36px;
+    }
+    .form{
+        background-color: rgba(235, 234, 237, 0.3);
+        border-radius: 10px;
+        padding: 48px 50px 64px;
+        width: 470px;
+    }
+    label{
+        font-size: 14px;
+        line-height: 26px;
+        letter-spacing: 2px;
+        font-weight: bold;
+        text-transform: uppercase;
+        margin-bottom: 6px;
+    }
+    input{
+        font-size: 18px;
+        line-height: 26px;
+        font-weight: 500;
+        padding: 12px 24px;
+        border-radius: 100px;
+        border: 2px solid #EBEAED;
+        width: 100%;
+        height: 50px;
+    }
+    #email{
+        margin-bottom: 37px;
+    }
+    ::-webkit-input-placeholder{
+        color: #151439;
+        opacity: 0.4;
+    }
+    textarea{
+        font-size: 18px;
+        line-height: 26px;
+        padding: 13px 19px;
+        resize: none;
+        border: 2px solid #EBEAED;
+        border-radius: 10px;
+        width: 100%;
+        height: 170px;
+        margin-bottom: 35px;
+    }
+    .bottom{
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+    #send{
+        text-decoration: none;
+        color: #ffffff;
+        padding: 12px 23px;
+        background-color: #25DAC5;
+        border-radius: 100px;
+        margin-top: 22px;
+    }
+</style>
+<body>
+    <div id="container">
+        <div class="left">
+            <div class="top">
+                <div class="title">
+                    <h1>Get in Touch</h1>
+                    <p>We appreciate each customer and we are proud that 60% of clients come back to work with us again.</p>
+                </div>
+                <ul class="contact">
+                    <li id="phone">+1 555 505 5050</li>
+                    <li id="envelope">info@designmodo.com</li>
+                </ul>
+            </div>
+            <div class="map">
+                <h3>Find Us on Map</h3>
+                <p>Via Salaria, 243, 00199 Rome</p>
+                <img src="Mask.png" alt="">
+            </div>
+        </div>
+        <div class="right">
+            <div class="title">
+                <h1>You Can Mail Us</h1>
+                <p>We are always looking for a next great project.</p>
+            </div>
+            <div class="form">
+                <label>e-mail <br>
+                    <input type="email"id="email" placeholder="Your email">
+                </label>
+                <label>message <br>
+                    <textarea id="msg" placeholder="Drop us a line"></textarea>
+                </label>
+                <div class="bottom">
+                    <label>name <br>
+                        <input type="text" id="name" placeholder="Your name">
+                    </label>
+                    <a href="" id="send">Send</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

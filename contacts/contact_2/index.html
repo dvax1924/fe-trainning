@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact_2</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    body{
+        font-family: sans-serif;
+        color: #1E0E62;
+        width: 100%;
+        min-height: 100vh;
+    }
+    #container{
+        padding: 80px 222px 100px;
+        justify-self: center;
+        text-align: center;
+    }
+    .title h3{
+        font-size: 14px;
+        line-height: 26px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: #151439;
+        opacity: 0.4;
+        margin-bottom: 18px;
+    }
+    .title h1{
+        font-size: 42px;
+        font-weight: bold;
+        line-height: 52px;
+    }
+    .title{
+        margin-bottom: 41px;
+    }
+    .form{
+        margin-bottom: 82px;
+        box-sizing: border-box;
+        width: 100%;
+    }
+    .form textarea{
+        height: 170px;
+        padding: 13px 19px;
+        box-sizing: border-box;
+        border: 2px solid #EBEAED;
+        border-radius: 10px;
+        resize: none;
+        font-size: 18px;
+        line-height: 26px;
+        margin-bottom: 29px;
+        color: rgba(21, 20, 57, 0.4);
+        font-family: sans-serif;
+        font-weight: 500;
+        width: 570px;
+    }
+    span{
+        align-items: center;
+        width: 100%;
+    }
+    #email{
+        font-size: 18px;
+        line-height: 26px;
+        font-weight: 500;
+        border-radius: 100px;
+        outline: none;
+        border: 2px solid #EBEAED;
+        padding: 17px 24px;
+        margin-right: 31px;
+        height: 60px;
+        width: 370px;
+    }
+    ::-webkit-input-placeholder{
+        color: #151439;
+        opacity: 0.4;
+    }
+    #btn{
+        text-decoration: none;
+        color: #ffffff;
+        padding: 17px 61px;
+        font-size: 20px;
+        line-height: 26px;
+        font-weight: 500;
+        border-radius: 100px;
+        background-color: #25DAC5;
+    }
+    .contact{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 94px;
+        width: 955px;
+    }
+    .city h3{
+        font-size: 14px;
+        line-height: 26px;
+        font-weight: bold;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        margin-bottom: 10px;
+    }
+    .city p{
+        font-size: 16px;
+        line-height: 26px;
+        color: #151439;
+        opacity: 0.4;
+    }
+</style>
+<body>
+    <div id="container">
+        <div class="title">
+            <h3>Get Started</h3>
+            <h1>Get in Touch with Us</h1>
+        </div>
+        <div class="form">
+            <textarea id="msg">Your message</textarea> <br>
+            <span>
+                <input type="email" id="email" placeholder="Your email  ">
+                <a href="" id="btn">Send</a>
+            </span>
+        </div>
+        <div class="contact">
+            <div class="city">
+                <h3>New York, NY</h3>
+                <p>62 West 55th Street, Suite 302 New York, NY, 10230</p>
+            </div>
+            <div class="city">
+                <h3>San Francisco, CA</h3>
+                <p>560 Judah St & 15th Ave, Apt. 5 San Francisco, CA, 230903</p>
+            </div>
+            <div class="city">
+                <h3>Dubai</h3>
+                <p>U237-02, Gold Tower, Jumeirah Lakes Towers, Dubai, UAE</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

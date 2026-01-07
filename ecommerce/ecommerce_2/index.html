@@ -1,0 +1,134 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>ecommerce_2</title>
+    </head>
+    <style>
+        *{text-decoration: none;
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            font-family: sans-serif;
+            color: #1E0E62;
+            width: 100%;
+            min-height: 100vh;;
+        }
+        .container{
+            max-width: 1170px;
+            height: 670px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin: 100px 215px;    
+        }
+        .card,.right{
+            border: 2px solid #EBEAED;
+            padding: 30px;
+            border-radius: 20px;
+            margin-bottom: 30px;
+            max-width: 570px;
+        }
+        label{
+            color: #151439;
+            opacity: 40%;
+            font-size: 14px;
+            letter-spacing: 2px;
+            line-height: 26px;
+            text-transform: uppercase;
+            margin-bottom: 2px;
+        }
+        span{
+            font-size: 22px;
+            line-height: 32px;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+        .card{
+            display: flex;
+            justify-content: space-between;
+        }
+        p{
+            font-size: 16px;
+            line-height: 26px;
+            color: #151439;
+            opacity: 40%;
+        }
+        .list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        .right img{
+            margin-bottom: 25px;
+        }
+        .btn{
+            display: flex;
+        }
+        .add{
+            font-size: 16px;
+            line-height: 22px;
+            font-weight: 500;
+            color: #1E0E62;
+            border: 2px solid #EBEAED;
+            border-radius: 100px;
+            padding: 9px 16px;
+            margin-right: 17px;
+            margin-top: 72px;
+        }
+        .price{
+            color: #482BE7;
+            font-size: 14px;
+            line-height: 26px;
+            font-weight: bold;
+            margin-top: 78px;
+        }
+    </style>
+    <body>
+        <div class="container">
+            <div class="left">
+                <div class="card ">
+                    <div class="info">
+                        <label>Apple</label><br>
+                        <span>iMac 27”</span>
+                        <p>• 1TB hard drive <br>• Two Thunderbolt 3 ports <br>• 16GB DDR4 memory</p>
+                        <div class="btn">
+                            <a href="" class="add">Add to Cart </a>
+                            <a href="" class="price">$4259</a>
+                        </div>
+                    </div>
+                        <img src="eco2_1.png" alt="eco2_1">
+                </div>
+                <div class="card">
+                    <div class="info">
+                        <label>Apple</label><br>
+                        <span>MacBook Pro 15”</span>
+                        <p>• 500Gb hard drive <br>• Two Thunderbolt 2 ports<br>• 8GB DDR4 memory</p>
+                        <div class="btn">
+                            <a href="" class="add">Add to Cart </a>
+                            <a href="" class="price">$4259</a>
+                        </div>
+                    </div>
+                        <img src="eco2_2.png" alt="eco2_2">
+                    </div>
+                </div>
+                <div class="right">
+                    <label>Dji mavic 2 pro</label><br>
+                    <span>Quadrocopter  White</span>
+                    <div class="list">
+                        <p>• 4K Stabilized Camera<br>• Flight Performance</p>
+                        <p>• Weight	4.44 pounds<br>• Offers up to 4.3 miles</p>
+                    </div>
+                    <img src="eco2_3.png" alt="eco2_3">
+                    <p>A quadcopter is multi-rotor copter with four arms, each of which has a motor and a propeller at their ends. </p>
+                    <div class="btn">
+                        <a href="" class="add">Add to Cart </a>
+                        <a href="" class="price">$799</a>
+                    </div>
+                </div>
+            </div>
+    </body>
+    </html>

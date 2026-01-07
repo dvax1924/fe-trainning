@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hot Air Balloon Flights</title>
+    <style>
+        * {
+            text-decoration: none;
+            box-sizing: border-box; 
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: sans-serif;
+            color: #1E0E62;
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        #container {
+            display: flex;
+            min-height: 100vh;
+            width: 100%;
+        }
+
+        .left {
+            background-image: url('eco24_1.png');
+            flex: 1 1 40%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .right {
+            flex: 1 1 60%; 
+            padding: 100px 258px 105px 130px; 
+            display: flex;
+            flex-direction: column;
+            justify-content: center; 
+        }
+
+        h1 {
+            font-size: 42px;
+            line-height: 52px;
+            letter-spacing: -0.4px;
+            font-weight: bold;
+            margin-bottom: 14px;
+        }
+
+        .description {
+            font-size: 16px;
+            line-height: 26px;
+            color: #151439;
+            opacity: 0.4;
+            margin-bottom: 50px;
+            max-width: 600px;
+        }
+
+        .box {
+            display: flex;
+            width: 100%; 
+            max-width: 550px;
+            margin-bottom: 40px;
+            align-items: flex-start;
+        }
+
+        .box .pic img {
+            margin-right: 20px;
+        }
+
+        .info {
+            flex: 1; 
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        h3 {
+            font-size: 14px;
+            font-weight: bold;
+            line-height: 26px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: 500;
+            color: #151439;
+            opacity: 0.4;
+        }
+
+        .info p {
+            font-size: 16px;
+            line-height: 24px;
+            color: #151439;
+            opacity: 0.4;
+            margin-bottom: 39px;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn1 {
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 500;
+            background-color: #482BE7;
+            border-radius: 100px;
+            padding: 10px 25px;
+        }
+
+        .btn2 {
+            color: #151439;
+            font-size: 14px;
+            font-weight: 500;
+            border: 2px solid #EBEAED;
+            padding: 10px 25px;
+            border-radius: 100px;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="left"></div>
+        
+        <div class="right">
+            <h1>Hot Air Balloon Flights</h1>
+            <p class="description">Explore the world in the air with an amazing view of some of the places you have never seen before with our excellent hot air balloon flights!</p>
+            
+            <div class="box">
+                <div class="pic">
+                    <img src="eco24_2.png" alt="flight_1">
+                </div>
+                <div class="info">
+                    <div class="top">
+                        <h3>Flight for one</h3>
+                        <label>$169</label>
+                    </div>
+                    <p>Enjoy a morning of serenity with an unforgettable 60 minute flight</p>
+                    <div class="btn-group">
+                        <a href="#" class="btn1">Let’s Go</a>
+                        <a href="#" class="btn2">More Info</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="pic">
+                    <img src="eco24_3.png" alt="flight_2">
+                </div>
+                <div class="info">
+                    <div class="top">
+                        <h3>Flight for Two</h3>
+                        <label>$269</label>
+                    </div>
+                    <p>Touchdown in style with Champagne and a gift hamper</p>
+                    <div class="btn-group">
+                        <a href="#" class="btn1">Let’s Go</a>
+                        <a href="#" class="btn2">More Info</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="pic">
+                    <img src="eco24_4.png" alt="flight_3">
+                </div>
+                <div class="info">
+                    <div class="top">
+                        <h3>Wedding celebration</h3>
+                        <label>$329</label>
+                    </div>
+                    <p>Take a magical sunrise flight together in an iconic Balloon</p>
+                    <div class="btn-group">
+                        <a href="#" class="btn1">Let’s Go</a>
+                        <a href="#" class="btn2">More Info</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

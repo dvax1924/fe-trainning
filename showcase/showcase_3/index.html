@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcase Grid Fixed</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: sans-serif;
+            color: #1E0E62;
+            background-color: #fff;
+            width: 100%;
+            min-height: 100vh;
+        }
+        #container {
+            max-width: 1140px; 
+            margin: 0 auto; 
+            padding: 100px 20px;
+            text-align: center;
+        }
+        .title {
+            margin-bottom: 60px;
+        }
+        .title h1 {
+            font-size: 42px;
+            line-height: 52px;
+            font-weight: bold;
+            margin-bottom: 24px;
+        }
+        .title p {
+            font-size: 22px;
+            font-weight: 500;
+            color: #151439;
+            opacity: 0.4; 
+            line-height: 32px;
+        }
+        .works {
+            display: grid;
+            grid-template-columns: 1fr 1fr; 
+            gap: 30px;
+        }
+        .box {
+            border: 2px solid #EBEAED;
+            border-radius: 10px;
+            padding: 44px 70px 0px 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center; 
+        }
+        .box h3 {
+            font-size: 22px;
+            font-weight: 500;
+            line-height: 32px;
+            margin: 15px 0;
+        }
+        .box p {
+            font-size: 16px;
+            line-height: 26px;
+            margin-bottom: 38px; 
+            color: #151439;
+            opacity: 0.4;
+        }
+        .box img {
+            max-width: 100%;
+            height: auto;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div class="title">
+            <h1>Great Landing Pages</h1>
+            <p>We have created a new product that will help designers, developers and<br> companies create websites for their startups quickly and easily.</p>
+        </div>
+        <div class="works">
+            <div class="box">
+                <h3>Sydney</h3>
+                <p>A showcase for your awesome iPhone designs.</p>
+                <img src="show3_1.png" alt="show3_1">
+            </div>
+            <div class="box">
+                <h3>London</h3>
+                <p>You have the design, you have the code.</p>
+                <img src="show3_2.png" alt="show3_2">
+            </div>
+            <div class="box">
+                <h3>New York</h3>
+                <p>Startup Framework. Suit up your startup.</p>
+                <img src="show3_3.png" alt="show3_3">
+            </div>
+            <div class="box">
+                <h3>Moscow</h3>
+                <p>Best Apple iWatch apps.</p>
+                <img src="show3_4.png" alt="show3_4">
+            </div>
+        </div>
+    </div>
+</body>
+</html>

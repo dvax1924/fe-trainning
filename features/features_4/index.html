@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <title>features</title>
+</head>
+<style>
+    *{
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    #container {    
+        max-width: 1400px;
+        height: 870px;
+        padding: 100px 115px 110px 100px;
+        justify-self: center;
+    }
+    body {
+        font-family: sans-serif;
+        color: #ffffff;
+        background-image: url('Image.png');
+        text-align: center;
+        background-position: initial;
+        background-size: cover;
+        background-repeat: no-repeat;
+        width: 100%;
+        min-height: 100vh;
+    }
+    h1 {
+        font-size: 42px;
+        line-height: 52px;
+        font-weight: bold;
+        margin-bottom: 30px;
+    }
+    .title p {
+        font-size: 22px;
+        line-height: 32px;
+        font-weight: 400px;
+        margin-bottom: 54px;
+        opacity: 70%;
+    }
+    .features {
+        display: grid;
+        gap: 30px;
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+    .grid {
+        padding: 61px 49px 99px;
+        box-sizing: border-box;
+        border-radius: 10px;
+        border: 2px solid #ffffff;
+        width: 370px;
+        height: 460px;
+    }
+    .grid h3 {
+        font-size: 22px;
+        font-weight: 400;
+        line-height: 32px;
+        margin-bottom: 17.8px;
+    }
+    .grid p {
+        font-size: 16px;
+        font-weight: 400;
+        line-height: 26px;
+        opacity: 70%;
+        margin-bottom: 26px;
+    }
+    #btn-learn {
+        font-size: 16px;
+        line-height: 22px;
+        font-weight: 400;
+        background-color: #E93A7D;
+        border-radius: 100px;
+        padding: 9px 22px;
+        text-decoration: none;
+        color: #ffffff;
+    }
+
+</style>
+<body>
+    <div id="container">
+        <div class="title">
+            <h1>Features</h1>
+            <p>We have created a new product that will help designers, developers<br> and companies create websites for
+                their startups quickly and easily.</p>
+        </div>
+        <div class="features">
+            <div class="grid">
+                <img src="flash.png" alt="fa-flash">
+                <h3>Easy to Use</h3>
+                <p>To get started, you select the desired sample and base the entire website on it. It’s that simple!</p>
+                <a href="/learnmore" id="btn-learn">Learn More</a>
+            </div>
+            <div class="grid">
+                <img src="random.png" alt="fa-random">
+                <h3>Variety of Designs</h3>
+                <p>You can decide whether to create your site using UI Kit blocks or samples. The blocks can merge together in various combinations.</p>
+                <a href="/learnmore" id="btn-learn">Learn More</a>
+            </div>
+            <div class="grid">
+                <img src="play.png" alt="fa-play-circle">
+                <h3>Feel Our Design</h3>
+                <p>Samples will show you the feeling on how to play around using the components in the website building process.</p>
+                <a href="/learnmore" id="btn-learn">Learn More</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
